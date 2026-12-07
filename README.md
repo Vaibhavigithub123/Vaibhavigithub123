@@ -1,6 +1,6 @@
 ### Hey there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
 
-I’m Vaibhavi, a Computer Science Engineer based in India, currently working toward full-stack developer 
+I’m Vaibhavi, a Frontend Engineer based in India, currently working toward full-stack developer 
 roles. 
 
 I enjoy building end-to-end projects with a strong focus on UI, smooth user experience, <br> and practical real-world use cases.
